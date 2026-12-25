@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NASMA — Restaurant & Brasserie Libanaise à Abidjan</title>
+    <meta name="description" content="Découvrez NASMA, le 1er restaurant et brasserie libanaise aux Deux Plateaux, Abidjan. Ambiance lounge chic, terrasse, cocktails signature et spécialités libanaises." />
+    <meta property="og:title" content="NASMA — Restaurant & Brasserie Libanaise à Abidjan" />
+    <meta property="og:description" content="Ambiance lounge chic, terrasse raffinée et cuisine libanaise authentique au cœur des Deux Plateaux." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#F9F6F0',
+              sand: '#F3EDE2',
+              'sand-dark': '#E6DCB8',
+              'dark-brown': '#2C221E',
+              gold: '#C5A059',
+              'gold-light': '#D4AF37',
+              olive: '#4A5D4E',
+              terracotta: '#D97757'
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Inter', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-cream text-dark-brown font-sans antialiased selection:bg-gold selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-cream/95 backdrop-blur-md border-b border-sand shadow-sm transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="#home" class="flex flex-col group">
+          <span class="font-serif text-2xl md:text-3xl font-bold tracking-wider text-dark-brown group-hover:text-gold transition-colors">NASMA</span>
+          <span class="text-[10px] md:text-xs tracking-widest uppercase text-olive font-medium">Restaurant & Brasserie Libanaise</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="#home" class="text-sm font-medium hover:text-gold transition-colors">Accueil</a>
+          <a href="#about" class="text-sm font-medium hover:text-gold transition-colors">À propos</a>
+          <a href="#menu" class="text-sm font-medium hover:text-gold transition-colors">Menu</a>
+          <a href="#gallery" class="text-sm font-medium hover:text-gold transition-colors">Galerie</a>
+          <a href="#reviews" class="text-sm font-medium hover:text-gold transition-colors">Avis</a>
+          <a href="#contact" class="text-sm font-medium hover:text-gold transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="#contact" class="bg-gold hover:bg-[#b08d48] text-white px-6 py-2.5 rounded-full text-sm font-medium shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+            Réserver
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-dark-brown focus:outline-none" aria-label="Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-cream border-b border-sand shadow-xl py-6 px-6 flex flex-col space-y-4">
+        <a href="#home" class="mobile-link text-base font-medium hover:text-gold transition-colors">Accueil</a>
+        <a href="#about" class="mobile-link text-base font-medium hover:text-gold transition-colors">À propos</a>
+        <a href="#menu" class="mobile-link text-base font-medium hover:text-gold transition-colors">Menu</a>
+        <a href="#gallery" class="mobile-link text-base font-medium hover:text-gold transition-colors">Galerie</a>
+        <a href="#reviews" class="mobile-link text-base font-medium hover:text-gold transition-colors">Avis</a>
+        <a href="#contact" class="mobile-link text-base font-medium hover:text-gold transition-colors">Contact</a>
+        <div class="pt-4 border-t border-sand">
+          <a href="#contact" class="flex items-center justify-center space-x-2 bg-gold text-white w-full py-3 rounded-full text-sm font-medium shadow">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span>Réserver une table</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- 1. Hero Section: Split Hero on #FAF8F5 -->
+      <section id="home" class="min-h-screen flex items-center pt-28 pb-16 bg-[#FAF8F5]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            
+            <!-- Left Column: Badge, Title, Paragraph, 2 Buttons -->
+            <div class="lg:col-span-6 space-y-6 text-left">
+              
+              <!-- Badge -->
+              <div class="inline-flex items-center space-x-2 bg-[#F3EDE2] px-4 py-1.5 rounded-full text-xs font-semibold text-olive tracking-wider uppercase shadow-sm">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#c89b6a]"></i>
+                <span>Abidjan - Deux Plateaux</span>
+              </div>
+
+              <!-- Grand titre serif with golden italic word -->
+              <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-dark-brown leading-tight">
+                L'art de la table libanaise au cœur des <span class="italic font-serif" style="color: #c89b6a;">Deux Plateaux</span>
+              </h1>
+
+              <!-- Paragraphe -->
+              <p class="text-base sm:text-lg text-dark-brown/80 font-light leading-relaxed">
+                Le 1<sup>er</sup> restaurant et brasserie libanaise d'Abidjan. Plongez dans une ambiance lounge chic, profitez de notre terrasse ensoleillée et savourez nos cocktails signature d'exception.
+              </p>
+
+              <!-- Two rounded buttons (#1e2336 and #1db97f) -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                <a href="#menu" class="bg-[#1e2336] hover:bg-[#1e2336]/90 text-white px-8 py-4 rounded-full text-sm font-semibold shadow-lg hover:shadow-xl transition-all text-center">
+                  Découvrir le menu
+                </a>
+                <a href="https://wa.me/2250747412663" target="_blank" rel="noopener noreferrer" class="bg-[#1db97f] hover:bg-[#1aa370] text-white px-8 py-4 rounded-full text-sm font-semibold shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2.5">
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  <span>Discuter sur WhatsApp</span>
+                </a>
+              </div>
+
+              <!-- Quick stats / highlights -->
+              <div class="grid grid-cols-3 gap-4 pt-8 border-t border-sand">
+                <div>
+                  <h4 class="font-serif text-xl font-bold text-[#c89b6a]">7j/7</h4>
+                  <p class="text-xs text-dark-brown/70 font-medium">Ouvert en continu</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-xl font-bold text-[#c89b6a]">100%</h4>
+                  <p class="text-xs text-dark-brown/70 font-medium">Authentique</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-xl font-bold text-[#c89b6a]">Cosy</h4>
+                  <p class="text-xs text-dark-brown/70 font-medium">Ambiance Lounge</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Column: Image in rounded-3xl card with badge "Deux Plateaux, Cocody" -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-white border border-sand/60 group">
+                <img src="nasma/face.jpg" alt="NASMA Restaurant Lounge" class="w-full h-[420px] sm:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700" />
+                
+                <!-- Bottom overlay badge -->
+                <div class="absolute bottom-4 left-4 right-4 bg-dark-brown/85 backdrop-blur-md px-6 py-4 rounded-2xl flex items-center justify-between text-cream shadow-lg border border-white/10">
+                  <div class="flex items-center space-x-3">
+                    <div class="p-2.5 bg-[#c89b6a]/20 rounded-xl text-[#c89b6a]">
+                      <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-serif font-semibold text-sm">NASMA Restaurant & Brasserie</h4>
+                      <p class="text-xs text-cream/70">Deux Plateaux, Cocody</p>
+                    </div>
+                  </div>
+                  <span class="text-xs bg-[#1db97f] text-white px-3 py-1 rounded-full font-medium">Ouvert</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Section -->
+      <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left images grid -->
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+              <div class="space-y-4">
+                <img src="nasma/cadre.jpg" alt="Terrasse NASMA" class="rounded-2xl shadow-md object-cover h-64 w-full transform hover:scale-[1.02] transition-transform duration-500" />
+                <img src="nasma/sale1.jpg" alt="Ambiance lounge" class="rounded-2xl shadow-md object-cover h-48 w-full transform hover:scale-[1.02] transition-transform duration-500" />
+              </div>
+              <div class="space-y-4 pt-8">
+                <img src="nasma/cadre2.jpg" alt="Salle à manger" class="rounded-2xl shadow-md object-cover h-48 w-full transform hover:scale-[1.02] transition-transform duration-500" />
+                <img src="nasma/sale2.jpg" alt="Restaurant NASMA" class="rounded-2xl shadow-md object-cover h-64 w-full transform hover:scale-[1.02] transition-transform duration-500" />
+              </div>
+            </div>
+
+            <!-- Right text content -->
+            <div class="lg:col-span-6 lg:pl-8">
+              <div class="inline-flex items-center space-x-2 text-gold text-xs font-semibold uppercase tracking-widest mb-3">
+                <i data-lucide="bookmark" class="w-4 h-4"></i>
+                <span>Notre Histoire & Cadre</span>
+              </div>
+              
+              <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-dark-brown mb-6 leading-tight">
+                Une invitation au voyage culinaire au cœur d'Abidjan
+              </h2>
+
+              <p class="text-dark-brown/80 leading-relaxed mb-6 font-light text-base sm:text-lg">
+                Idéalement situé sur le <strong>Boulevard des Martyrs (face à l'ENA, Deux Plateaux)</strong>, NASMA redéfinit l'art de vivre libanais dans une atmosphère à la fois élégante, chaleureuse et décontractée.
+              </p>
+
+              <p class="text-dark-brown/70 leading-relaxed mb-8 font-light text-sm sm:text-base">
+                Que ce soit pour un déjeuner d'affaires, un dîner romantique en terrasse, un moment de détente entre amis autour de nos cocktails signature ou une célébration intime dans notre salle à manger privée, NASMA vous promet une expérience sensorielle mémorable.
+              </p>
+
+              <div class="grid grid-cols-2 gap-6 pt-6 border-t border-sand">
+                <div>
+                  <h4 class="font-serif text-2xl font-bold text-gold mb-1">7j / 7</h4>
+                  <p class="text-xs text-dark-brown/70 uppercase tracking-wider font-medium">Ouvert tous les jours</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-2xl font-bold text-gold mb-1">09h - 00h</h4>
+                  <p class="text-xs text-dark-brown/70 uppercase tracking-wider font-medium">Horaires continus</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Menu Section -->
+      <section id="menu" class="py-24 bg-sand/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-gold text-xs font-semibold uppercase tracking-widest mb-2 block">Gastronomie libanaise</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-dark-brown mb-4">Nos Spécialités</h2>
+            <p class="text-dark-brown/70 font-light text-base">Découvrez notre carte riche en saveurs authentiques, préparées avec passion et raffinement.</p>
+            
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mt-8" id="menu-tabs">
+              <button onclick="filterMenu('all')" class="menu-tab-btn active bg-dark-brown text-cream px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm">Tous</button>
+              <button onclick="filterMenu('mezza')" class="menu-tab-btn bg-white text-dark-brown hover:bg-sand px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm border border-sand">Mezza & Entrées</button>
+              <button onclick="filterMenu('grillades')" class="menu-tab-btn bg-white text-dark-brown hover:bg-sand px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm border border-sand">Grillades</button>
+              <button onclick="filterMenu('signature')" class="menu-tab-btn bg-white text-dark-brown hover:bg-sand px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm border border-sand">Plats Signature</button>
+              <button onclick="filterMenu('boissons')" class="menu-tab-btn bg-white text-dark-brown hover:bg-sand px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm border border-sand">Mocktails & Boissons</button>
+              <button onclick="filterMenu('salades')" class="menu-tab-btn bg-white text-dark-brown hover:bg-sand px-5 py-2 rounded-full text-xs font-medium transition-all shadow-sm border border-sand">Salades & Thés</button>
+            </div>
+          </div>
+
+          <!-- Menu Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-grid">
+            
+            <!-- Mezza & Entrées -->
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="mezza">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-olive bg-sand/60 px-3 py-1 rounded-full">Mezza & Entrées</span>
+                <span class="font-serif text-lg font-bold text-gold">6 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Kébbé Nasma</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Croquettes de boulghour croustillantes farcies à la viande hachée parfumée aux épices fines.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="mezza">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-olive bg-sand/60 px-3 py-1 rounded-full">Mezza & Entrées</span>
+                <span class="font-serif text-lg font-bold text-gold">8 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Rouleaux de Sojok</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Petits rouleaux croustillants garnis de saucisse libanaise légèrement relevée et fromage.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="mezza">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-olive bg-sand/60 px-3 py-1 rounded-full">Mezza & Entrées</span>
+                <span class="font-serif text-lg font-bold text-gold">7 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Manti</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Délicieux raviolis libanais nappés de sauce yaourt à l'ail et beurre fondu aux pignons.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="mezza">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-olive bg-sand/60 px-3 py-1 rounded-full">Mezza & Entrées</span>
+                <span class="font-serif text-lg font-bold text-gold">9 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Crevettes panées</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Grosses crevettes croustillantes servies avec sauce cocktail maison relevée.</p>
+            </div>
+
+            <!-- Grillades -->
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="grillades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-terracotta bg-sand/60 px-3 py-1 rounded-full">Grillades</span>
+                <span class="font-serif text-lg font-bold text-gold">12 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Tawouk</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Brochettes de blanc de poulet marinées à l'ail, au citron et aux épices douces, cuites au feu de bois.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="grillades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-terracotta bg-sand/60 px-3 py-1 rounded-full">Grillades</span>
+                <span class="font-serif text-lg font-bold text-gold">12 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Grillades Mixtes</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Assortiment généreux de brochettes de taouk, kafta et agneau tendre.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="grillades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-terracotta bg-sand/60 px-3 py-1 rounded-full">Grillades</span>
+                <span class="font-serif text-lg font-bold text-gold">15 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Côtelette</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Tendres côtelettes d'agneau grillées à la perfection, parfumées aux herbes.</p>
+            </div>
+
+            <!-- Plats Signature -->
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="signature">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-gold bg-sand/60 px-3 py-1 rounded-full">Plats Signature</span>
+                <span class="font-serif text-lg font-bold text-gold">12 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Médaillon de Bœuf</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Tendre médaillon de bœuf nappé d'une sauce aux champignons onctueuse, servi avec frites maison.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="signature">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-gold bg-sand/60 px-3 py-1 rounded-full">Plats Signature</span>
+                <span class="font-serif text-lg font-bold text-gold">12 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Steak Frites</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Classique incontournable de la brasserie revisité avec une viande tendre et frites croustillantes.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="signature">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-gold bg-sand/60 px-3 py-1 rounded-full">Plats Signature</span>
+                <span class="font-serif text-lg font-bold text-gold">12 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Médaillon de Poulet</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Suprême de poulet tendre cuisiné avec finesse, accompagné de garniture du chef.</p>
+            </div>
+
+            <!-- Mocktails & Boissons -->
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="boissons">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-sky-700 bg-sand/60 px-3 py-1 rounded-full">Mocktails & Boissons</span>
+                <span class="font-serif text-lg font-bold text-gold">6 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Piña Colada</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Alliance onctueuse de crème de coco et jus d'ananas frais.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="boissons">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-sky-700 bg-sand/60 px-3 py-1 rounded-full">Mocktails & Boissons</span>
+                <span class="font-serif text-lg font-bold text-gold">6 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Coco Chanel</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Cocktail signature rafraîchissant aux notes fruitées et florales délicates.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="boissons">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-sky-700 bg-sand/60 px-3 py-1 rounded-full">Mocktails & Boissons</span>
+                <span class="font-serif text-lg font-bold text-gold">6 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Virgin Batida</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Mélange exotique de fruits frais et lait condensé.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="boissons">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-sky-700 bg-sand/60 px-3 py-1 rounded-full">Mocktails & Boissons</span>
+                <span class="font-serif text-lg font-bold text-gold">6 000 F <span class="text-xs font-normal text-dark-brown/60">/ verre</span></span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Vins 0%</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Sélection de vins sans alcool d'exception pour accompagner vos repas.</p>
+            </div>
+
+            <!-- Salades & Thés -->
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="salades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-emerald-700 bg-sand/60 px-3 py-1 rounded-full">Salades & Thés</span>
+                <span class="font-serif text-lg font-bold text-gold">9 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Salade de Crabe</h3>
+              <p class="text-sm text-dark-brown/70 font-light">chairs de crabe fraîches, avocat, agrumes et vinaigrette légère du chef.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="salades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-emerald-700 bg-sand/60 px-3 py-1 rounded-full">Salades & Thés</span>
+                <span class="font-serif text-lg font-bold text-gold">4 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Thé Tibétain</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Infusion chaude parfumée et réconfortante aux notes épicées.</p>
+            </div>
+
+            <div class="menu-card bg-white p-6 rounded-2xl shadow-sm border border-sand/60 hover:shadow-md transition-shadow" data-category="salades">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs uppercase tracking-wider font-semibold text-emerald-700 bg-sand/60 px-3 py-1 rounded-full">Salades & Thés</span>
+                <span class="font-serif text-lg font-bold text-gold">3 000 F</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-dark-brown mb-2">Thé Marocain</h3>
+              <p class="text-sm text-dark-brown/70 font-light">Thé vert à la menthe fraîche, préparé dans la plus pure tradition.</p>
+            </div>
+
+          </div>
+
+          <!-- Average Budget Note -->
+          <div class="mt-12 bg-white border border-sand rounded-2xl p-6 text-center max-w-xl mx-auto shadow-sm flex items-center justify-center space-x-4">
+            <div class="p-3 bg-sand rounded-full text-gold">
+              <i data-lucide="info" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs text-dark-brown/60 uppercase tracking-wider font-medium">Indication tarifaire</p>
+              <p class="font-serif text-lg font-semibold text-dark-brown">Budget moyen : 10 000 – 15 000 FCFA par personne</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. Gallery Section -->
+      <section id="gallery" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-gold text-xs font-semibold uppercase tracking-widest mb-2 block">Immersion visuelle</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-dark-brown mb-4">Notre Galerie</h2>
+            <p class="text-dark-brown/70 font-light text-base">Un aperçu de notre cadre enchanteur et de nos créations culinaires.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Gallery Item 1 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/sale2.jpg" alt="Notre terrasse" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Notre terrasse</span>
+              </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/mange3.jpg" alt="Mezza libanais" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Mezza libanais</span>
+              </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/mange1.jpg" alt="Cocktails signature" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Cocktails signature</span>
+              </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/sale4.jpg" alt="Salle privée" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Salle privée</span>
+              </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/face7.jpg" alt="Grillades" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Grillades</span>
+              </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="relative group overflow-hidden rounded-2xl shadow-md h-80">
+              <img src="nasma/ambiance.jpg" alt="Ambiance lounge" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-brown/80 via-dark-brown/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <span class="font-serif text-white text-lg font-semibold tracking-wide">Ambiance lounge</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Customer Reviews Section -->
+      <section id="reviews" class="py-24 bg-sand/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-gold text-xs font-semibold uppercase tracking-widest mb-2 block">Témoignages</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-dark-brown mb-4">Avis Clients</h2>
+            <p class="text-dark-brown/70 font-light text-base">Ce que nos convives disent de leur expérience chez NASMA.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Review 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand/60 flex flex-col justify-between relative">
+              <div class="absolute top-6 right-6 text-gold/20 font-serif text-6xl leading-none">“</div>
+              <div>
+                <div class="flex items-center space-x-1 text-gold mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-dark-brown/80 font-light text-sm sm:text-base leading-relaxed mb-6">
+                  "Un cadre raffiné et une ambiance lounge très cosy. Le hummus basilic et le chawarma sont excellents !"
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 pt-4 border-t border-sand/60">
+                <div class="w-10 h-10 rounded-full bg-sand flex items-center justify-center font-serif font-bold text-gold">YK</div>
+                <div>
+                  <h4 class="font-semibold text-sm text-dark-brown">Yasmine K.</h4>
+                  <p class="text-xs text-dark-brown/60">Cliente vérifiée</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand/60 flex flex-col justify-between relative">
+              <div class="absolute top-6 right-6 text-gold/20 font-serif text-6xl leading-none">“</div>
+              <div>
+                <div class="flex items-center space-x-1 text-gold mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-dark-brown/80 font-light text-sm sm:text-base leading-relaxed mb-6">
+                  "Idéal pour célébrer en famille ou entre amis. La terrasse est magnifique et les cocktails sont au top."
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 pt-4 border-t border-sand/60">
+                <div class="w-10 h-10 rounded-full bg-sand flex items-center justify-center font-serif font-bold text-gold">JM</div>
+                <div>
+                  <h4 class="font-semibold text-sm text-dark-brown">Jean-Marc D.</h4>
+                  <p class="text-xs text-dark-brown/60">Client vérifié</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-sand/60 flex flex-col justify-between relative">
+              <div class="absolute top-6 right-6 text-gold/20 font-serif text-6xl leading-none">“</div>
+              <div>
+                <div class="flex items-center space-x-1 text-gold mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-dark-brown/80 font-light text-sm sm:text-base leading-relaxed mb-6">
+                  "Un service attentionné et de belles découvertes culinaires libanaises aux Deux Plateaux."
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 pt-4 border-t border-sand/60">
+                <div class="w-10 h-10 rounded-full bg-sand flex items-center justify-center font-serif font-bold text-gold">FS</div>
+                <div>
+                  <h4 class="font-semibold text-sm text-dark-brown">Fatou S.</h4>
+                  <p class="text-xs text-dark-brown/60">Cliente vérifiée</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Reservation & Contact Section -->
+      <section id="contact" class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-dark-brown text-cream rounded-3xl p-8 sm:p-14 shadow-2xl relative overflow-hidden">
+            <!-- Decorative circle -->
+            <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+              <div class="text-center max-w-xl mx-auto mb-10">
+                <span class="text-gold text-xs font-semibold uppercase tracking-widest mb-3 block">Réservations & Contact</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream mb-4">Réservez votre table</h2>
+                <p class="text-cream/80 font-light text-sm sm:text-base">
+                  Choisissez entre un échange direct sur WhatsApp ou l'utilisation de notre formulaire de réservation dédié.
+                </p>
+              </div>
+
+              <!-- Detached Direct WhatsApp Button -->
+              <div class="text-center mb-10">
+                <a href="https://wa.me/2250747412663" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center space-x-3 bg-[#1db97f] hover:bg-[#1aa370] text-white px-8 py-4 rounded-full text-base font-semibold shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-0.5">
+                  <i data-lucide="message-circle" class="w-6 h-6"></i>
+                  <span>Discuter directement avec NASMA sur WhatsApp</span>
+                </a>
+              </div>
+
+              <div class="relative flex py-2 items-center mb-8">
+                <div class="flex-grow border-t border-cream/20"></div>
+                <span class="flex-shrink mx-4 text-cream/50 text-xs uppercase tracking-widest">ou formulaire de réservation</span>
+                <div class="flex-grow border-t border-cream/20"></div>
+              </div>
+
+              <!-- WhatsApp Interactive Reservation Form -->
+              <form id="whatsapp-reservation-form" class="space-y-4 max-w-xl mx-auto bg-white/5 p-6 sm:p-8 rounded-2xl border border-cream/10 backdrop-blur-sm mb-12">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-medium text-cream/80 mb-1.5">Nom complet</label>
+                    <input type="text" id="res-name" required placeholder="Votre nom" class="w-full bg-dark-brown/60 border border-cream/20 rounded-xl px-4 py-2.5 text-sm text-cream placeholder-cream/40 focus:outline-none focus:border-gold" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-medium text-cream/80 mb-1.5">Nombre de personnes</label>
+                    <select id="res-guests" class="w-full bg-dark-brown/60 border border-cream/20 rounded-xl px-4 py-2.5 text-sm text-cream focus:outline-none focus:border-gold">
+                      <option value="2 personnes">2 personnes</option>
+                      <option value="3 personnes">3 personnes</option>
+                      <option value="4 personnes">4 personnes</option>
+                      <option value="5-6 personnes">5-6 personnes</option>
+                      <option value="7+ personnes">7+ personnes (Groupe)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-medium text-cream/80 mb-1.5">Date souhaitée</label>
+                    <input type="date" id="res-date" required class="w-full bg-dark-brown/60 border border-cream/20 rounded-xl px-4 py-2.5 text-sm text-cream focus:outline-none focus:border-gold" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-medium text-cream/80 mb-1.5">Heure</label>
+                    <select id="res-time" class="w-full bg-dark-brown/60 border border-cream/20 rounded-xl px-4 py-2.5 text-sm text-cream focus:outline-none focus:border-gold">
+                      <option value="12:00">12:00 (Déjeuner)</option>
+                      <option value="13:00">13:00 (Déjeuner)</option>
+                      <option value="19:30">19:30 (Dîner)</option>
+                      <option value="20:30">20:30 (Dîner)</option>
+                      <option value="21:30">21:30 (Lounge / Soirée)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-medium text-cream/80 mb-1.5">Remarques ou préférences (terrasse, anniversaire...)</label>
+                  <textarea id="res-notes" rows="2" placeholder="Ex: Souhaite une table en terrasse..." class="w-full bg-dark-brown/60 border border-cream/20 rounded-xl px-4 py-2.5 text-sm text-cream placeholder-cream/40 focus:outline-none focus:border-gold"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-gold hover:bg-[#b08d48] text-white py-3.5 rounded-xl font-semibold text-sm shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
+                  <i data-lucide="send" class="w-5 h-5"></i>
+                  <span>Envoyer la réservation pré-remplie sur WhatsApp</span>
+                </button>
+              </form>
+
+              <!-- Info details -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8 border-t border-cream/15 text-left">
+                <div class="flex items-start space-x-4">
+                  <div class="p-3 bg-gold/20 rounded-xl text-gold shrink-0">
+                    <i data-lucide="clock" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream text-base mb-1">Horaires d'ouverture</h3>
+                    <p class="text-cream/70 text-sm font-light">Ouvert 7j/7 de 9h00 à minuit</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                  <div class="p-3 bg-gold/20 rounded-xl text-gold shrink-0">
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream text-base mb-1">Adresse</h3>
+                    <p class="text-cream/70 text-sm font-light">Bd des Martyrs, Deux Plateaux (face ENA), Cocody, Abidjan</p>
+                    <a href="tel:+2250747412663" class="inline-flex items-center space-x-2 text-gold hover:underline text-sm font-medium mt-2">
+                      <i data-lucide="phone" class="w-4 h-4"></i>
+                      <span>+225 07 47 41 26 63</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Robust Inline SVG Social Logos -->
+    <footer class="bg-dark-brown text-cream/70 border-t border-cream/10 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-cream/10">
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-wider text-cream">NASMA</span>
+            <p class="text-xs text-cream/60 mt-1 uppercase tracking-widest">Restaurant & Brasserie Libanaise, Abidjan</p>
+          </div>
+
+          <!-- Social media logos & links with Inline SVG -->
+          <div class="flex items-center space-x-4">
+            <!-- Instagram Logo -->
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-cream/10 hover:bg-gold hover:text-white flex items-center justify-center transition-all group" aria-label="Instagram">
+              <svg class="w-5 h-5 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <!-- Facebook Logo -->
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-cream/10 hover:bg-gold hover:text-white flex items-center justify-center transition-all group" aria-label="Facebook">
+              <svg class="w-5 h-5 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                <path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.375 14.5 5 15.5 5H18V0h-3.808C10.59 0 9 1.581 9 4.615V8z"/>
+              </svg>
+            </a>
+            <!-- TikTok Logo -->
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-cream/10 hover:bg-gold hover:text-white flex items-center justify-center transition-all group" aria-label="TikTok">
+              <svg class="w-5 h-5 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+            </a>
+            <!-- WhatsApp Logo -->
+            <a href="https://wa.me/2250747412663" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-cream/10 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-all group" aria-label="WhatsApp">
+              <svg class="w-5 h-5 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.372.115.347-.228 1.112-1.251 1.261-1.95.149-.699.149-1.297.104-1.371z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-cream/50 gap-4">
+          <p>© 2026 NASMA. Tous droits réservés.</p>
+          <p class="font-light">Boulevard des Martyrs, Deux Plateaux, Abidjan</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Chatbot Widget -->
+    <div id="chatbot-container" class="fixed bottom-6 right-6 z-50">
+      <!-- Chat Toggle Button -->
+      <button id="chat-toggle-btn" class="bg-gold hover:bg-[#b08d48] text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-transform hover:scale-105" aria-label="Ouvrir le chat">
+        <i data-lucide="message-square" class="w-6 h-6"></i>
+      </button>
+
+      <!-- Chat Box Window -->
+      <div id="chat-window" class="hidden absolute bottom-16 right-0 w-80 sm:w-96 bg-white rounded-2xl shadow-2xl border border-sand overflow-hidden flex flex-col transition-all duration-300 transform scale-95 opacity-0">
+        <!-- Chat Header -->
+        <div class="bg-dark-brown text-cream p-4 flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="w-8 h-8 rounded-full bg-gold flex items-center justify-center text-white font-bold text-xs">N</div>
+            <div>
+              <h3 class="font-serif font-semibold text-sm">Assistant NASMA</h3>
+              <p class="text-[10px] text-cream/70 flex items-center space-x-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+                <span>En ligne</span>
+              </p>
+            </div>
+          </div>
+          <button id="chat-close-btn" class="text-cream/70 hover:text-cream">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div id="chat-messages" class="p-4 h-72 overflow-y-auto space-y-3 bg-sand/20 text-xs sm:text-sm">
+          <div class="flex items-start space-x-2">
+            <div class="w-6 h-6 rounded-full bg-gold text-white flex items-center justify-center text-[10px] shrink-0">N</div>
+            <div class="bg-white p-3 rounded-2xl rounded-tl-none shadow-sm text-dark-brown max-w-[80%]">
+              Bonjour et Bienvenue chez <strong>NASMA</strong> ! Comment puis-je vous aider aujourd'hui (réservation, menu, horaires) ?
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Suggestions -->
+        <div class="px-3 py-2 bg-white border-t border-sand flex flex-wrap gap-1.5 text-[11px]">
+          <button onclick="sendQuickReply('Horaires')" class="bg-sand/60 hover:bg-sand text-dark-brown px-2.5 py-1 rounded-full transition-colors">Horaires ?</button>
+          <button onclick="sendQuickReply('Réservation')" class="bg-sand/60 hover:bg-sand text-dark-brown px-2.5 py-1 rounded-full transition-colors">Réserver une table</button>
+          <button onclick="sendQuickReply('Menu')" class="bg-sand/60 hover:bg-sand text-dark-brown px-2.5 py-1 rounded-full transition-colors">Voir les spécialités</button>
+          <button onclick="sendQuickReply('Adresse')" class="bg-sand/60 hover:bg-sand text-dark-brown px-2.5 py-1 rounded-full transition-colors">Adresse exacte</button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form id="chat-form" class="p-3 bg-white border-t border-sand flex items-center space-x-2">
+          <input type="text" id="chat-input" placeholder="Posez votre question..." class="flex-1 bg-sand/50 border border-sand rounded-full px-4 py-2 text-xs focus:outline-none focus:border-gold" />
+          <button type="submit" class="bg-gold hover:bg-[#b08d48] text-white p-2 rounded-full transition-colors" aria-label="Envoyer">
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JavaScript Interactions -->
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+
+      // Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // Menu Filtering Function
+      function filterMenu(category) {
+        const buttons = document.querySelectorAll('.menu-tab-btn');
+        buttons.forEach(btn => {
+          btn.classList.remove('active', 'bg-dark-brown', 'text-cream');
+          btn.classList.add('bg-white', 'text-dark-brown', 'border', 'border-sand');
+        });
+
+        // Activate clicked button
+        event.currentTarget.classList.remove('bg-white', 'text-dark-brown', 'border', 'border-sand');
+        event.currentTarget.classList.add('active', 'bg-dark-brown', 'text-cream');
+
+        const cards = document.querySelectorAll('.menu-card');
+        cards.forEach(card => {
+          if (category === 'all' || card.dataset.category === category) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      }
+
+      // WhatsApp Reservation Form Handler
+      const reservationForm = document.getElementById('whatsapp-reservation-form');
+      if (reservationForm) {
+        // Set default date to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('res-date').value = today;
+
+        reservationForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('res-name').value.trim();
+          const guests = document.getElementById('res-guests').value;
+          const date = document.getElementById('res-date').value;
+          const time = document.getElementById('res-time').value;
+          const notes = document.getElementById('res-notes').value.trim();
+
+          const message = `Bonjour NASMA 👋%0AJe souhaite réserver une table :%0A- Nom : ${encodeURIComponent(name)}%0A- Nombre de personnes : ${encodeURIComponent(guests)}%0A- Date : ${encodeURIComponent(date)}%0A- Heure : ${encodeURIComponent(time)}${notes ? '%0A- Remarques : ' + encodeURIComponent(notes) : ''}`;
+
+          const whatsappUrl = `https://wa.me/2250747412663?text=${message}`;
+          window.open(whatsappUrl, '_blank');
+        });
+      }
+
+      // Chatbot Logic
+      const chatToggleBtn = document.getElementById('chat-toggle-btn');
+      const chatWindow = document.getElementById('chat-window');
+      const chatCloseBtn = document.getElementById('chat-close-btn');
+      const chatForm = document.getElementById('chat-form');
+      const chatInput = document.getElementById('chat-input');
+      const chatMessages = document.getElementById('chat-messages');
+
+      let chatOpen = false;
+
+      chatToggleBtn.addEventListener('click', () => {
+        chatOpen = !chatOpen;
+        if (chatOpen) {
+          chatWindow.classList.remove('hidden');
+          setTimeout(() => {
+            chatWindow.classList.remove('scale-95', 'opacity-0');
+            chatWindow.classList.add('scale-100', 'opacity-100');
+          }, 10);
+        } else {
+          chatWindow.classList.add('scale-95', 'opacity-0');
+          setTimeout(() => {
+            chatWindow.classList.add('hidden');
+          }, 300);
+        }
+      });
+
+      chatCloseBtn.addEventListener('click', () => {
+        chatOpen = false;
+        chatWindow.classList.add('scale-95', 'opacity-0');
+        setTimeout(() => {
+          chatWindow.classList.add('hidden');
+        }, 300);
+      });
+
+      function addMessage(text, sender) {
+        const isUser = sender === 'user';
+        const msgDiv = document.createElement('div');
+        msgDiv.className = `flex items-start space-x-2 ${isUser ? 'justify-end' : ''}`;
+
+        if (!isUser) {
+          msgDiv.innerHTML = `
+            <div class="w-6 h-6 rounded-full bg-gold text-white flex items-center justify-center text-[10px] shrink-0">N</div>
+            <div class="bg-white p-3 rounded-2xl rounded-tl-none shadow-sm text-dark-brown max-w-[80%]">${text}</div>
+          `;
+        } else {
+          msgDiv.innerHTML = `
+            <div class="bg-dark-brown text-cream p-3 rounded-2xl rounded-tr-none shadow-sm max-w-[80%]">${text}</div>
+          `;
+        }
+
+        chatMessages.appendChild(msgDiv);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      function getBotResponse(query) {
+        const q = query.toLowerCase();
+        if (q.includes('horaire') || q.includes('ouvert') || q.includes('heure')) {
+          return "NASMA est ouvert 7j/7 de 9h00 à minuit en continu !";
+        } else if (q.includes('réserv') || q.includes('table')) {
+          return "Vous pouvez remplir le formulaire de réservation dans la section Contact ou cliquer sur le bouton WhatsApp pour réserver instantanément.";
+        } else if (q.includes('menu') || q.includes('plat') || q.includes('carte') || q.includes('spécialité')) {
+          return "Notre carte propose des mezza (Kébbé, Sojok), des grillades (Tawouk, Côtes d'agneau), des plats signature (Médaillon de bœuf) et de délicieux mocktails (Piña Colada, Coco Chanel). Le budget moyen est de 10 000 – 15 000 FCFA.";
+        } else if (q.includes('adresse') || q.includes('situe') || q.includes('où') || q.includes('quartier') || q.includes('cocody')) {
+          return "Nous sommes situés sur le Boulevard des Martyrs, aux Deux Plateaux (face à l'ENA), Cocody, Abidjan.";
+        } else {
+          return "C'est un plaisir de vous répondre ! Pour toute demande spécifique ou réservation immédiate, contactez notre équipe sur WhatsApp au +225 07 47 41 26 63.";
+        }
+      }
+
+      function sendQuickReply(topic) {
+        addMessage(topic, 'user');
+        setTimeout(() => {
+          const reply = getBotResponse(topic);
+          addMessage(reply, 'bot');
+        }, 500);
+      }
+
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = chatInput.value.trim();
+        if (!text) return;
+
+        addMessage(text, 'user');
+        chatInput.value = '';
+
+        setTimeout(() => {
+          const reply = getBotResponse(text);
+          addMessage(reply, 'bot');
+        }, 600);
+      });
+    </script>
+  </body>
+</html>
